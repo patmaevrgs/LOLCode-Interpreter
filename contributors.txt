@@ -1,0 +1,6 @@
+Section: ST-6L
+
+GROUP 6 Members:
+    Barrientos, John Paul W.
+    Santos, Pamela Joy S.B.
+    Vargas, Patricia Mae I.
